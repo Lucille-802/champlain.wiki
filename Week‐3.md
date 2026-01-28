@@ -1,0 +1,1 @@
+notes and files for week 3
