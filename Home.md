@@ -1,2 +1,1 @@
-Welcome to the champlain wiki!
-pyuidkpuxbdumtwdhpyeuikj
+Welcome to the stuff for Champlain
