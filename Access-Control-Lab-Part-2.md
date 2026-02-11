@@ -6,18 +6,17 @@ Each profile is for a specific type of traffic allowed through the firewall. For
 # Deliverable 2
 
 
-![D2](url)
+![D2](https://github.com/Lucille-802/champlain/blob/main/d2-block-rhidam.png)
 
 # Deliverable 3
 
 
-information in D3
+![D3](https://github.com/Lucille-802/champlain/blob/main/d3-connecting-to-girja.png)
 
 # Deliverable 4
 
 
-information in D4
-
+![D4](https://github.com/Lucille-802/champlain/blob/main/d4-ping-girja.png)
 
 # Deliverable 5
 
