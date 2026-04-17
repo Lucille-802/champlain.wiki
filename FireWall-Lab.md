@@ -9,8 +9,9 @@
 # Deliverable 3
 
 <img width="507" height="137" alt="image" src="https://github.com/user-attachments/assets/0d101b8f-c562-46dc-ad7a-e65309fe164d" />
-ICMP is protocal that tests the connection to another device across a network.
-I did not need to change any setting to get a successful ping
+
+ICMP is a protocol that tests the connection to another device across a network.
+I did not need to change any settings to get a successful ping.
 
 # Deliverable 4
 
@@ -25,7 +26,7 @@ I did not need to change any setting to get a successful ping
 
 # Deliverable 6
 
-When i first checked my last 40 logs i had no dropped packets, but once i disabled ICMPv4 and pinged the VM i got dropped logs. because the ping command uses ICMP it blocked the command from sending a responce.
+When I first checked my last 40 logs, I had no dropped packets, but once I disabled ICMPv4 and pinged the VM, I got dropped logs. Because the ping command uses ICMP, it blocked the command from sending a response.
 
 
 # Deliverable 8
